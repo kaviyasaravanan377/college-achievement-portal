@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Achievement</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<form action="submit.php" method="POST" enctype="multipart/form-data">
+<h2>Student Achievement Form</h2>
+<input type="text" name="name" placeholder="Student Name" required>
+<input type="text" name="register_no" placeholder="Register Number" required>
+<select name="department">
+<option>CSE</option><option>ECE</option><option>EEE</option>
+<option>CIVIL</option><option>MECHANICAL</option><option>DIPLOMA</option>
+</select>
+<select name="category">
+<option>Technical</option>
+<option>Sports</option>
+<option>Cultural</option>
+<option>NPTEL</option>
+<option>Publication</option>
+<option>Participation</option>
+</select>
+<input type="text" name="title" placeholder="Achievement Title" required>
+<input type="text" name="prize" placeholder="Prize / Result">
+<input type="file" name="certificate" required>
+<button type="submit">Submit</button>
+</form>
+</div>
+</body>
+</html>
